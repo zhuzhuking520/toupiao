@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""WebVote 后端单元测试 / 集成测试
+"""JJ 投票系统后端单元测试 / 集成测试
 
 使用 FastAPI TestClient + 内存 SQLite，通过依赖覆盖注入独立测试库，
 不污染真实的 webvote.db。运行方式（在 backend 目录）：pytest -q

@@ -11,7 +11,7 @@ const username = computed(() => localStorage.getItem('username'))
 <template>
   <el-container class="layout">
     <el-header class="header">
-      <div class="brand" @click="router.push('/')">🗳️ WebVote 在线投票系统</div>
+      <div class="brand" @click="router.push('/')">🗳️ JJ 投票系统</div>
       <div v-if="username" class="user-area">
         <el-menu mode="horizontal" :ellipsis="false" router class="nav">
           <el-menu-item index="/">投票大厅</el-menu-item>

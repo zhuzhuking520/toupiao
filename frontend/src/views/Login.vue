@@ -20,7 +20,7 @@ async function onSubmit() {
       <div class="brand-panel">
         <div class="logo">🗳️</div>
         <h1 class="brand-name">JJ 投票系统</h1>
-        <p class="brand-slogan">发起投票，让每一个声音都被听见</p>
+        <p class="brand-slogan">主打一个没有广告</p>
         <ul class="features">
           <li>快速发起单选 / 多选投票</li>
           <li>分享链接，随时随地参与</li>

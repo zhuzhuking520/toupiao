@@ -40,7 +40,7 @@ async function onSubmit() {
 <template>
   <div class="auth-page">
     <el-card class="auth-card">
-      <h2 class="title">注册 JJ 投票系统账号</h2>
+      <h2 class="title">注册 JJ投票系统账号</h2>
       <el-form ref="formRef" :model="form" :rules="rules" label-position="top">
         <el-form-item label="用户名" prop="username">
           <el-input v-model="form.username" placeholder="2~50 个字符" />

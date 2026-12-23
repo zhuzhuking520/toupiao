@@ -19,7 +19,7 @@ async function onSubmit() {
     <div class="auth-shell">
       <div class="brand-panel">
         <div class="logo">🗳️</div>
-        <h1 class="brand-name">JJ 投票系统</h1>
+        <h1 class="brand-name">JJ投票系统</h1>
         <p class="brand-slogan">主打一个没有广告</p>
         <ul class="features">
           <li>快速发起单选 / 多选投票</li>

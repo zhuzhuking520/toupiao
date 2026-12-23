@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""JJ 投票系统后端入口：FastAPI 应用"""
+"""JJ投票系统后端入口：FastAPI 应用"""
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -11,7 +11,7 @@ from .votes import router as votes_router
 # 启动时建表（课程项目够用；生产应使用迁移工具）
 models.Base.metadata.create_all(bind=engine)
 
-app = FastAPI(title="JJ 投票系统", version="0.1.0")
+app = FastAPI(title="JJ投票系统", version="0.1.0")
 
 # 前后端分离：允许 Vite 开发服务器跨域访问
 app.add_middleware(
